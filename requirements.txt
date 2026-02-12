@@ -1,0 +1,4 @@
+mesa
+numpy
+matplotlib
+torch  # optionnel si on passe à DQN, mais pas nécessaire pour Q-table
